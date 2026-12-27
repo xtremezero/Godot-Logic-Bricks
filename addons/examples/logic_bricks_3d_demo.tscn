@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cnhq2fyftdd8"]
+
+[ext_resource type="Script" uid="uid://svl4ivnnbipe" path="res://addons/examples/logic_bricks_3d_demo.gd" id="1"]
+
+[node name="LogicBrick3DDemo" type="Node3D" unique_id=48178924]
+script = ExtResource("1")
